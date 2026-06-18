@@ -79,8 +79,8 @@ const LandingPage = ({ onGetStarted, trendingMovies = [] }) => {
       {/* Footer */}
       <footer className="cv-landing-footer">
         <div className="cv-landing-footer-badge glass-card">
-          <span className="student-info-item">👨‍💻 Candidate: <strong>Naitik Pathak</strong></span>
-          <span className="student-info-item">🆔 Student UID: <strong>23BCB10041</strong></span>
+          <span className="student-info-item">👨‍💻 Candidate: <strong>Divya</strong></span>
+          <span className="student-info-item">🆔 Student UID: <strong>23BCB10019</strong></span>
           <span className="student-info-item">👥 Assessment Group: <strong>G16</strong></span>
         </div>
         <p className="cv-landing-footer-text">&copy; 2026 Cineverse. Created for SWC assessment submission.</p>

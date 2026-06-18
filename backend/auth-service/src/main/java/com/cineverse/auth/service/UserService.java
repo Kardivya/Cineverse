@@ -71,7 +71,7 @@ public class UserService {
     // Initialize default users if db is empty (for SWC Assessment quick testing)
     public void initDefaultUsers() {
         if (userRepository.count() == 0) {
-            userRepository.save(new User(null, "Naitik Pathak", "naitik@cineverse.com", PasswordEncoder.encode("123456"), "Admin", "Active"));
+            userRepository.save(new User(null, "Divya", "divya@cineverse.com", PasswordEncoder.encode("123456"), "Admin", "Active"));
             userRepository.save(new User(null, "Alice Smith", "alice@cineverse.com", PasswordEncoder.encode("123456"), "User", "Active"));
             userRepository.save(new User(null, "Bob Jones", "bob@cineverse.com", PasswordEncoder.encode("123456"), "User", "Active"));
             userRepository.save(new User(null, "Cinema Manager", "manager@cineverse.com", PasswordEncoder.encode("123456"), "Theatre Owner", "Active"));

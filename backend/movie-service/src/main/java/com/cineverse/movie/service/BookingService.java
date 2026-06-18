@@ -181,7 +181,7 @@ public class BookingService {
 
     public void initDefaultBookings() {
         if (bookingRepository.count() == 0) {
-            bookingRepository.save(new Booking(null, "Naitik Pathak", "100000000000000000000003", "Inception", "show_init_id", "C-2, C-3", 25.0, "CONFIRMED", null));
+            bookingRepository.save(new Booking(null, "Divya", "100000000000000000000003", "Spider-Man: Across the Spider-Verse", "show_init_id", "C-2, C-3", 25.0, "CONFIRMED", null));
         }
     }
 }

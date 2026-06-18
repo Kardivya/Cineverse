@@ -116,34 +116,34 @@ public class MovieService {
 
     public void initDefaultMovies() {
         if (movieRepository.count() == 0) {
-            movieRepository.save(new Movie("100000000000000000000001", "Interstellar", "Sci-Fi", 2014, 8.7, 
-                "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
-                "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival. Faced with dwindling resources on Earth, a group of scientists and pilots embark on the most important mission in human history.",
+            movieRepository.save(new Movie("100000000000000000000001", "Dune: Part Two", "Sci-Fi", 2024, 8.6, 
+                "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80",
+                "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family. Faced with choices between the love of his life and the fate of the universe, he endeavors to prevent a terrible future.",
                 new ArrayList<>()));
 
-            movieRepository.save(new Movie("100000000000000000000002", "The Dark Knight", "Action", 2008, 9.0, 
-                "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=600&auto=format&fit=crop&q=80",
-                "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+            movieRepository.save(new Movie("100000000000000000000002", "Oppenheimer", "Drama", 2023, 8.9, 
+                "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&auto=format&fit=crop&q=80",
+                "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb, tracking his rise and the subsequent political fallout.",
                 new ArrayList<>()));
 
-            movieRepository.save(new Movie("100000000000000000000003", "Inception", "Sci-Fi", 2010, 8.8, 
-                "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600&auto=format&fit=crop&q=80",
-                "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project.",
+            movieRepository.save(new Movie("100000000000000000000003", "Spider-Man: Across the Spider-Verse", "Action", 2023, 8.7, 
+                "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=600&auto=format&fit=crop&q=80",
+                "Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence. When the heroes clash, Miles must redefine what it means to be a hero.",
                 new ArrayList<>()));
 
-            movieRepository.save(new Movie("100000000000000000000004", "Pulp Fiction", "Thriller", 1994, 8.9, 
-                "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=600&auto=format&fit=crop&q=80",
-                "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption in Los Angeles.",
+            movieRepository.save(new Movie("100000000000000000000004", "Parasite", "Thriller", 2019, 8.6, 
+                "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600&auto=format&fit=crop&q=80",
+                "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
                 new ArrayList<>()));
 
-            movieRepository.save(new Movie("100000000000000000000005", "Gladiator", "Action", 2000, 8.5, 
+            movieRepository.save(new Movie("100000000000000000000005", "Mad Max: Fury Road", "Action", 2015, 8.1, 
                 "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&auto=format&fit=crop&q=80",
-                "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+                "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshiper, and a drifter named Max.",
                 new ArrayList<>()));
 
-            movieRepository.save(new Movie("100000000000000000000006", "The Godfather", "Drama", 1972, 9.2, 
+            movieRepository.save(new Movie("100000000000000000000006", "Whiplash", "Drama", 2014, 8.5, 
                 "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&auto=format&fit=crop&q=80",
-                "The aging patriarch of an organized crime dynasty in postwar New York City transfers control of his clandestine empire to his reluctant youngest son.",
+                "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
                 new ArrayList<>()));
         }
     }

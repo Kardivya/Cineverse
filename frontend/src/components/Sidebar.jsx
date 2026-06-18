@@ -49,13 +49,13 @@ const Sidebar = ({
         <h4 className="cv-sidebar-title">Student Profile</h4>
         <div className="cv-sidebar-profile">
           <div className="cv-profile-detail">
-            <strong>Naitik Pathak</strong>
+            <strong>Divya</strong>
           </div>
           <div className="cv-profile-detail" style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
             Role: <strong>{userRole}</strong>
           </div>
           <div className="cv-profile-detail" style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-            UID: 23BCB10041
+            UID: 23BCB10019
           </div>
           <div className="cv-profile-detail" style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
             Group: G16

@@ -1,14 +1,15 @@
 :root {
-  /* Cinematic Palette */
-  --primary: #f5c518; /* Cineverse Gold */
-  --secondary: #e50914; /* Accent Red */
-  --bg-main: #080a0f; /* Deep Space Dark */
-  --bg-surface: rgba(20, 26, 38, 0.6);
-  --bg-surface-hover: rgba(30, 38, 56, 0.8);
+  /* Cinematic Palette - Custom Premium Cyberpunk Violet/Teal Theme */
+  --primary: #a855f7; /* Electric Purple */
+  --secondary: #06b6d4; /* Radiant Teal/Cyan */
+  --accent: #f43f5e; /* Rose Neon */
+  --bg-main: #07050f; /* Ultra Dark Velvet Obsidian */
+  --bg-surface: rgba(18, 12, 38, 0.6);
+  --bg-surface-hover: rgba(30, 20, 60, 0.8);
   
   /* Borders & Gradients */
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-color-hover: rgba(255, 255, 255, 0.18);
+  --border-color: rgba(168, 85, 247, 0.15);
+  --border-color-hover: rgba(168, 85, 247, 0.35);
   
   /* Typography */
   --text-main: #ffffff;
@@ -23,9 +24,9 @@
   --radius-md: 16px;
   --radius-lg: 24px;
   
-  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.25);
-  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.7);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.8);
 }
 
 /* Base resets */
@@ -63,35 +64,36 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(245, 197, 24, 0.3);
+  background: rgba(168, 85, 247, 0.4);
 }
 
 /* Glassmorphism helpers */
 .glass {
-  background: rgba(10, 12, 18, 0.7);
+  background: rgba(10, 8, 20, 0.75);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-color);
 }
 
 .glass-card {
-  background: rgba(20, 26, 38, 0.45);
+  background: rgba(18, 12, 38, 0.5);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   padding: 1.5rem;
-  transition: border-color 0.2s, background-color 0.2s;
+  transition: border-color 0.2s, background-color 0.2s, transform 0.2s;
 }
 
 .glass-card:hover {
   border-color: var(--border-color-hover);
-  background-color: rgba(30, 38, 56, 0.55);
+  background-color: rgba(30, 20, 60, 0.65);
+  transform: translateY(-2px);
 }
 
 /* Typography utilities */
 .gradient-text {
-  background: linear-gradient(135deg, var(--primary) 0%, #ff9e00 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

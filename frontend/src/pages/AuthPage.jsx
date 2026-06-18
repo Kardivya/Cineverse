@@ -8,8 +8,8 @@ import { useAuth } from '../context/AuthContext';
 const AuthPage = ({ onLoginSuccess, onCancel }) => {
   const { login, register } = useAuth();
   const [isLogin, setIsLogin] = useState(true);
-  const [name, setName] = useState('Naitik Pathak');
-  const [email, setEmail] = useState('naitik@cineverse.com');
+  const [name, setName] = useState('Divya');
+  const [email, setEmail] = useState('divya@cineverse.com');
   const [password, setPassword] = useState('123456');
   const [role, setRole] = useState('User'); // 'User', 'Theatre Owner', 'Admin'
   const [error, setError] = useState('');
@@ -129,7 +129,7 @@ const AuthPage = ({ onLoginSuccess, onCancel }) => {
         <div className="cv-auth-info-box glass-card">
           <p><strong>SWC Assessment Quick Testing Creds:</strong></p>
           <ul>
-            <li><strong>Admin</strong>: <em>naitik@cineverse.com</em> / <em>123456</em></li>
+            <li><strong>Admin</strong>: <em>divya@cineverse.com</em> / <em>123456</em></li>
             <li><strong>User</strong>: <em>alice@cineverse.com</em> / <em>123456</em></li>
             <li><strong>Theatre Owner</strong>: <em>manager@cineverse.com</em> / <em>123456</em></li>
           </ul>

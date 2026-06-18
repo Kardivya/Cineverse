@@ -44,12 +44,12 @@ apiClient.interceptors.response.use(
 const INITIAL_MOVIES = [
   {
     id: 1,
-    title: 'Interstellar',
+    title: 'Dune: Part Two',
     genre: 'Sci-Fi',
-    year: 2014,
-    rating: 8.7,
-    image: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600&auto=format&fit=crop&q=80',
-    overview: 'A team of explorers travel through a wormhole in space in an attempt to ensure humanity\'s survival.',
+    year: 2024,
+    rating: 8.6,
+    image: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80',
+    overview: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.',
     reviews: [
       { id: 1, author: 'Aman', comment: 'Visually stunning and emotionally heavy!', rating: 5 },
       { id: 2, author: 'Alice', comment: 'Great sound design and acting.', rating: 4 }
@@ -57,51 +57,51 @@ const INITIAL_MOVIES = [
   },
   {
     id: 2,
-    title: 'The Dark Knight',
-    genre: 'Action',
-    year: 2008,
-    rating: 9.0,
-    image: 'https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=600&auto=format&fit=crop&q=80',
-    overview: 'When the menace known as the Joker wreaks havoc and chaos on Gotham, Batman must accept one of the greatest tests.',
+    title: 'Oppenheimer',
+    genre: 'Drama',
+    year: 2023,
+    rating: 8.9,
+    image: 'https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&auto=format&fit=crop&q=80',
+    overview: 'The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.',
     reviews: [
-      { id: 1, author: 'Naitik Pathak', comment: 'Heath Ledger was legendary.', rating: 5 }
+      { id: 1, author: 'Divya', comment: 'Cillian Murphy was legendary.', rating: 5 }
     ]
   },
   {
     id: 3,
-    title: 'Inception',
-    genre: 'Sci-Fi',
-    year: 2010,
-    rating: 8.8,
-    image: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80',
-    overview: 'A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea.',
+    title: 'Spider-Man: Across the Spider-Verse',
+    genre: 'Action',
+    year: 2023,
+    rating: 8.7,
+    image: 'https://images.unsplash.com/photo-1635805737707-575885ab0820?w=600&auto=format&fit=crop&q=80',
+    overview: 'Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.',
     reviews: [
-      { id: 1, author: 'Naitik Pathak', comment: 'Masterpiece film!', rating: 5 }
+      { id: 1, author: 'Divya', comment: 'Masterpiece animation film!', rating: 5 }
     ]
   },
   {
     id: 4,
-    title: 'The Godfather',
-    genre: 'Drama',
-    year: 1972,
-    rating: 9.2,
+    title: 'Parasite',
+    genre: 'Thriller',
+    year: 2019,
+    rating: 8.6,
     image: 'https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600&auto=format&fit=crop&q=80',
-    overview: 'The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.',
+    overview: 'Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.',
     reviews: []
   }
 ];
 
 const INITIAL_SHOWS = [
-  { id: 1, movieId: 3, movieTitle: 'Inception', showDate: '2026-06-12', showTime: '18:00', blockedSeats: 'B-3, B-4, D-5, D-6' },
-  { id: 2, movieId: 1, movieTitle: 'Interstellar', showDate: '2026-06-12', showTime: '21:00', blockedSeats: 'A-1, A-2, C-5' }
+  { id: 1, movieId: 3, movieTitle: 'Spider-Man: Across the Spider-Verse', showDate: '2026-06-12', showTime: '18:00', blockedSeats: 'B-3, B-4, D-5, D-6' },
+  { id: 2, movieId: 1, movieTitle: 'Dune: Part Two', showDate: '2026-06-12', showTime: '21:00', blockedSeats: 'A-1, A-2, C-5' }
 ];
 
 const INITIAL_BOOKINGS = [
-  { id: 1, username: 'naitik', movieTitle: 'Inception', seats: 'C-2, C-3', price: 25.0 }
+  { id: 1, username: 'divya', movieTitle: 'Spider-Man: Across the Spider-Verse', seats: 'C-2, C-3', price: 25.0 }
 ];
 
 const INITIAL_USERS = [
-  { id: 1, username: 'naitik@cineverse.com', name: 'Naitik Pathak', role: 'Admin', status: 'Active' },
+  { id: 1, username: 'divya@cineverse.com', name: 'Divya', role: 'Admin', status: 'Active' },
   { id: 2, username: 'alice@cineverse.com', name: 'Alice Smith', role: 'User', status: 'Active' },
   { id: 3, username: 'manager@cineverse.com', name: 'Theatre Manager', role: 'Theatre Owner', status: 'Active' }
 ];

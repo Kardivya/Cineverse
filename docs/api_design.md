@@ -20,8 +20,8 @@ Manages user registration, login, and administrative user management.
 - **Request Body**:
   ```json
   {
-    "name": "Naitik Pathak",
-    "username": "naitik",
+    "name": "Divya",
+    "username": "divya",
     "password": "mySecurePassword",
     "role": "Admin",
     "status": "Active"
@@ -31,8 +31,8 @@ Manages user registration, login, and administrative user management.
   ```json
   {
     "id": 1,
-    "name": "Naitik Pathak",
-    "username": "naitik",
+    "name": "Divya",
+    "username": "divya",
     "role": "Admin",
     "status": "Active"
   }
@@ -43,7 +43,7 @@ Manages user registration, login, and administrative user management.
 - **Request Body**:
   ```json
   {
-    "username": "naitik",
+    "username": "divya",
     "password": "mySecurePassword",
     "role": "Admin"
   }
@@ -52,7 +52,7 @@ Manages user registration, login, and administrative user management.
   - Returns a Base64-encoded authentication session token (containing `"username:role"`).
   ```json
   {
-    "token": "bmFpdGlrOkFkbWlu"
+    "token": "ZGl2eWE6QWRtaW4="
   }
   ```
 
@@ -63,8 +63,8 @@ Manages user registration, login, and administrative user management.
   [
     {
       "id": 1,
-      "name": "Naitik Pathak",
-      "username": "naitik",
+      "name": "Divya",
+      "username": "divya",
       "role": "Admin",
       "status": "Active"
     }
@@ -121,7 +121,7 @@ Manages movies, show schedules, and seat bookings.
     "reviews": [
       {
         "id": 1,
-        "author": "Naitik Pathak",
+        "author": "Divya",
         "comment": "Masterpiece film!",
         "rating": 5
       }
@@ -224,7 +224,7 @@ Manages ratings and reviews submitted by viewers.
     {
       "id": 1,
       "movieId": 3,
-      "author": "Naitik Pathak",
+      "author": "Divya",
       "comment": "Masterpiece film!",
       "rating": 5
     }
@@ -237,7 +237,7 @@ Manages ratings and reviews submitted by viewers.
   ```json
   {
     "movieId": 3,
-    "author": "Naitik Pathak",
+    "author": "Divya",
     "comment": "Masterpiece film!",
     "rating": 5
   }
@@ -247,7 +247,7 @@ Manages ratings and reviews submitted by viewers.
   {
     "id": 1,
     "movieId": 3,
-    "author": "Naitik Pathak",
+    "author": "Divya",
     "comment": "Masterpiece film!",
     "rating": 5
   }

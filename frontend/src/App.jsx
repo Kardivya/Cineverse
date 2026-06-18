@@ -381,8 +381,8 @@ function AppContent() {
       <footer className="footer">
         <div className="footer-content">
           <div className="student-info-badge glass-card">
-            <span className="student-info-item">👨‍💻 Candidate: <strong>Naitik Pathak</strong></span>
-            <span className="student-info-item">🆔 Student UID: <strong>23BCB10041</strong></span>
+            <span className="student-info-item">👨‍💻 Candidate: <strong>Divya</strong></span>
+            <span className="student-info-item">🆔 Student UID: <strong>23BCB10019</strong></span>
             <span className="student-info-item">👥 Assessment Group: <strong>G16</strong></span>
             <span className="student-info-item">📋 Course Code / Assessment: <strong>Assessment SWC</strong></span>
           </div>
